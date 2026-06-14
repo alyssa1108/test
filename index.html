@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrapbook Template</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- jQuery + Turn.js -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4.1.0/turn.min.js"></script>
+</head>
+<body>
+  <!-- Forest Green Book Cover -->
+  <div id="cover" class="book-cover">
+    <h1>Our Love Story</h1>
+    <p>A scrapbook of us ♡</p>
+    <button onclick="openBook()">Open Book</button>
+  </div>
+
+  <!-- Password Page -->
+  <div id="passwordPage" class="hidden">
+    <h2>Enter Password</h2>
+    <input type="password" id="passwordInput" placeholder="Password">
+    <button onclick="checkPassword()">Unlock</button>
+  </div>
+
+  <!-- Flipbook (template with 2 pages) -->
+  <div id="flipbook" class="hidden">
+    <div class="page"><h2>Page 1</h2><p>Placeholder content</p></div>
+    <div class="page"><h2>Page 2</h2><p>Placeholder content</p></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

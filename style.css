@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #013220; /* Forest green */
+  color: #FFD700; /* Gold */
+  text-align: center;
+}
+
+/* Book Cover */
+.book-cover {
+  padding: 60px;
+  background: #013220;
+  color: #FFD700;
+  border: 8px solid #FFD700;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 100px auto;
+  box-shadow: 0 0 25px rgba(255,215,0,0.6);
+  position: relative;
+  transition: transform 1s ease; /* cover opening animation */
+}
+
+/* Decorative floral border */
+.book-cover::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: 15px;
+  bottom: 15px;
+  border: 4px dashed #FFD700;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #FFD700;
+  color: #013220;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#flipbook {
+  width: 800px;
+  height: 500px;
+  margin: 50px auto;
+}
+
+.page {
+  background: #fff;
+  border: 2px solid #FFD700;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+
+
+
